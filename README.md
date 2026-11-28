@@ -1,47 +1,46 @@
-# 🗣️ About Me:
-I'm a passionate software developer specializing in backend web applications using Django, desktop applications with C/C++ (primarily with Qt Framework), and Python for both automation and desktop apps. My current focus is on building scalable solutions for web and desktop platforms, while also exploring the vast potential of automation.
+# Hi
 
-One of my biggest aspirations is to dive deep into low-level programming, particularly in developing software for graphic cards, with a keen interest in NVIDIA technologies.
+I’m a software developer and final-year Cybernetic Electronics Engineering student in Nicaragua. I love observational astronomy and robotics, and **C++ and Python** are the languages I reach for when I want to explore a scientific question.
 
-Feel free to connect with me through my social platforms or explore some of the projects I’ve been working on below.
+**Observational astronomy & astroinformatics.** During my astrophysics research internship at **CENCA Bridge**, I used Python and observations from NASA’s TESS mission to study the central star of the planetary nebula **Sh 2-71**. I extracted light curves from telescope images, corrected for instrumental effects, and searched for repeating patterns in the star’s brightness. One part of the analysis I especially enjoyed was comparing period estimates and asking how much confidence the observations justified.
 
-## Portfolio:
-[Portfolio](https://juansobalvarro.github.io/portfolio/)
+**Robotics & aerospace informatics.** I’ve built software for an ABB industrial robot from two directions. With **RoboForger**, I worked on turning CAD geometry into RAPID motion paths. With **RobeRT**, I developed middleware that lets me control the robot from Python through a C++ core. I’d love to bring that experience into space robotics, particularly onboard software that helps a rover interpret sensor data and decide how to move.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-steve-sobalvarro-guerrero-2b9bbb326/) 
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/26459610) 
-[![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/juanxd4516) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/JuanSobalvarroG) 
+**Software engineering.** Through **JuSo Software**, I build custom applications for businesses, including clinical laboratory software and inventory management tools. I work with Django and React for web applications and Qt for desktop tools. I’m also interested in low-level programming and in learning how to use GPUs to speed up scientific simulations and data analysis.
 
-# 💻 Tech Stack:
-Here are some of the technologies and tools I actively work with:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) 
-![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=flat&logo=Qt&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) 
-![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=flat&logo=opengl) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) 
-![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=flat&logo=gunicorn&logoColor=white) 
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) 
+[Explore my portfolio →](https://portfolio.juso-software.com)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=JuanSobalvarro&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=JuanSobalvarro&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=JuanSobalvarro&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+## Some tools
 
-# 🧩 LeetCode Stats:
-[![LeetCode Stats](https://leetcard.jacoblin.cool/JuanSobalvarro?theme=dark&font=Sans%20Serif&ext=heatmap)](https://leetcode.com/JuanSobalvarro)
+| Area | Languages, tools, and methods |
+| --- | --- |
+| Scientific computing | Python, C++, NumPy, pandas, Matplotlib, Jupyter |
+| Observational astronomy | Astropy, Lightkurve, PyAstronomy, FITS images, TESS photometry |
+| Time-series analysis | Light-curve extraction and detrending, phase dispersion minimization, string-length period searches |
+| Robotics & embedded systems | C/C++, ABB RAPID, PlatformIO, CMake, real-time communication |
+| Desktop & graphics | Qt, PySide6, OpenCV, OpenGL |
+| Web & databases | Django, Django REST Framework, React, TypeScript, PostgreSQL, MySQL |
+| Infrastructure | Linux, Bash, Git, GitHub, Docker, Nginx, Gunicorn, Cloudflare, Google Cloud |
 
----
+## Socials
 
-[![](https://visitcount.itsvg.in/api?id=JuanSobalvarro&icon=0&color=0)](https://visitcount.itsvg.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-steve-sobalvarro-guerrero-2b9bbb326/)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/26459610)
+[![Twitch](https://img.shields.io/badge/Twitch-9146FF?logo=twitch&logoColor=white)](https://twitch.tv/juanxd4516)
+[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/JuanSobalvarroG)
+
+## GitHub stats
+
+![Juan’s GitHub stats](https://github-readme-stats.vercel.app/api?username=JuanSobalvarro&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+
+![GitHub contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=JuanSobalvarro&theme=dark&hide_border=true)
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JuanSobalvarro&theme=dark&hide_border=true&layout=compact)
+
+## LeetCode
+
+[![Juan’s LeetCode stats](https://leetcard.jacoblin.cool/JuanSobalvarro?theme=dark&font=Sans%20Serif&ext=heatmap)](https://leetcode.com/JuanSobalvarro)
 
 ---
+
+[![Profile visits](https://visitcount.itsvg.in/api?id=JuanSobalvarro&icon=0&color=0)](https://visitcount.itsvg.in)
